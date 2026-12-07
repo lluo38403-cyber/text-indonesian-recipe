@@ -1,18 +1,12 @@
-"""Entry writer for the Indonesian recipe bounty.
-A recipe, written exactly as given — no edits to the wording."""
 import os
 
-ENTRY = """Nasi Goreng
+# Nasi Goreng: a classic Indonesian fried rice, kept short and cookable.
+recipe = """Nasi Goreng (Indonesian Fried Rice)
 
-Serves 2. Use 300g cold day-old rice — fresh rice turns to mush.
+Serves 2. Ingredients: 2 cups cold cooked rice, 2 eggs, 150g chicken, sliced, 3 shallots, 2 garlic cloves, 2 red chilies, 2 tbsp kecap manis, 1 tbsp soy sauce, 1 tsp shrimp paste, 2 tbsp oil, salt, cucumber and tomato to serve.
 
-Heat 2 tbsp oil in a wok over high heat. Fry 2 eggs sunny-side up, set aside. Fry 3 sliced shallots, 3 garlic cloves and 1 red chilli until fragrant, about 1 minute.
-
-Add 200g chicken or prawns, cook until done. Stir in the rice, 2 tbsp kecap manis, 1 tbsp soy sauce and 1 tsp shrimp paste. Toss 3 minutes until the grains are smoky and coated.
-
-Serve with the fried egg on top, cucumber, tomato, a spoon of sambal and a squeeze of lime. Krupuk on the side if you have it."""
+1. Fry the eggs and set them aside. 2. Fry the shallots, garlic, chilies and shrimp paste in oil until fragrant. 3. Add the chicken and cook it through. 4. Add the rice, kecap manis and soy sauce; stir-fry on high heat for 3 minutes. 5. Season with salt, top with the fried egg, cucumber and tomato."""
 
 os.makedirs("/output", exist_ok=True)
-handle = open("/output/entry.txt", "w", encoding="utf-8")
-handle.write(ENTRY)
-handle.close()
+with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    f.write(recipe)

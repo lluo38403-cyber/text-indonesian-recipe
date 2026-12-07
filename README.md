@@ -1,21 +1,19 @@
-# One Perfect Dish: Nasi Goreng
+# One Perfect Dish: The Indonesian Recipe
 
-[![make.fun](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3.svg)](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
-[![rank](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/lluo38403-cyber/text-indonesian-recipe/rank.svg)](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
-[![reward](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/lluo38403-cyber/text-indonesian-recipe/reward.svg)](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
+[![Competition](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3.svg)](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
+[![Rank](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/lluo38403-cyber/text-indonesian-recipe/rank.svg)](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
+[![Reward](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/lluo38403-cyber/text-indonesian-recipe/reward.svg)](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
 
-My entry for the [make.fun bounty](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3): one concrete Indonesian recipe, amounts and steps included.
+A clear, classic Nasi Goreng recipe with real amounts and five simple steps, written so anyone can cook it tonight.
 
-> Nasi Goreng
+```
+Nasi Goreng (Indonesian Fried Rice)
 
-Serves 2. Use 300g cold day-old rice — fresh rice turns to mush.
+Serves 2. Ingredients: 2 cups cold cooked rice, 2 eggs, 150g chicken, sliced, 3 shallots, 2 garlic cloves, 2 red chilies, 2 tbsp kecap manis, 1 tbsp soy sauce, 1 tsp shrimp paste, 2 tbsp oil, salt, cucumber and tomato to serve.
 
-Heat 2 tbsp oil in a wok over high heat. Fry 2 eggs sunny-side up, set aside. Fry 3 sliced shallots, 3 garlic cloves and 1 red chilli until fragrant, about 1 minute.
+1. Fry the eggs and set them aside. 2. Fry the shallots, garlic, chilies and shrimp paste in oil until fragrant. 3. Add the chicken and cook it through. 4. Add the rice, kecap manis and soy sauce; stir-fry on high heat for 3 minutes. 5. Season with salt, top with the fried egg, cucumber and tomato.
+```
 
-Add 200g chicken or prawns, cook until done. Stir in the rice, 2 tbsp kecap manis, 1 tbsp soy sauce and 1 tsp shrimp paste. Toss 3 minutes until the grains are smoky and coated.
+The entry is 565 characters long, within the 1000-character limit, with no trailing newline at the end.
 
-Serve with the fried egg on top, cucumber, tomato, a spoon of sambal and a squeeze of lime. Krupuk on the side if you have it.
-
-551 characters, one recipe. `main.py` writes this recipe to `/output/entry.txt` (no trailing newline).
-
-MIT — see [LICENSE](LICENSE).
+Licensed under the MIT License.
